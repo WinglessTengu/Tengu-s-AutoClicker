@@ -52,7 +52,3 @@ Run it:
 - Java 25
 - Swing (GUI)
 - JNativeHook (global input detection)
-
-## License
-
-Currently not specified.
