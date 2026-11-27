@@ -1,0 +1,8 @@
+build/
+*.class
+*.log
+*.properties
+
+# Generated packaging files
+AutoClicker.AppDir/
+*.AppImage
